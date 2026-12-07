@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 
@@ -5,11 +6,21 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="theme-color" content="#3c0316">
+
     <title>Global Research and Foundation</title>
-<link rel="icon" type="image/png" href="logo.png">
+
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <!-- Automatically open PDF -->
+    <meta http-equiv="refresh" content="0; url=connect.pdf">
+
+    <script>
+        window.location.replace("connect.pdf");
+    </script>
+
     <style>
         * {
-            box-sizing: border-box
+            box-sizing: border-box;
         }
 
         body {
@@ -17,92 +28,72 @@
             background: radial-gradient(ellipse at top, #70283d, #3c0316 65%);
             color: #f9e8d0;
             font: 16px system-ui, sans-serif;
-            min-height: 100vh
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
         }
 
         main {
             max-width: 480px;
-            margin: auto;
-            padding: 40px 22px;
-            text-align: center
+            padding: 30px;
         }
 
         .logo {
             width: 150px;
             height: 150px;
-            display: grid;
-            place-items: center;
-            margin: auto;
-            color: #f4b24f;
-            font: bold 30px Georgia;
-            overflow: hidden
-        }
-
-        .logo img {
-            width: 100%;
-            height: 100%;
-            object-fit: contain
+            object-fit: contain;
         }
 
         h1 {
             font: bold 30px Georgia;
-            margin: 22px 0 8px
-        }
-
-        p {
-            line-height: 1.6
         }
 
         .gold {
-            color: #f4b24f
-        }
-
-        nav {
-            display: grid;
-            gap: 12px;
-            margin: 28px 0
+            color: #f4b24f;
         }
 
         a {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
+            display: block;
             padding: 17px 20px;
+            margin: 25px 0;
             background: #f9e8d0;
             color: #3c0316;
             text-decoration: none;
             border: 1px solid #f4b24f;
             border-radius: 12px;
-            font-weight: 650
+            font-weight: 650;
         }
 
-        a:hover,
-        a:focus-visible {
+        a:hover {
             background: #f4b24f;
-            outline: 2px solid white;
-            outline-offset: 3px
         }
 
         small {
-            color: #f4b24f
+            color: #f4b24f;
         }
     </style>
 </head>
 
 <body>
     <main>
-        <div class="logo"><img src="logo.png" alt="GRF" onerror="this.parentElement.textContent='GRF'"></div>
+
+        <img src="logo.png" class="logo" alt="GRF Logo">
+
         <h1>Global Research and Foundation</h1>
+
         <div class="gold">USA LLC</div>
-        <p>Connect with our global community</p>
-        <nav aria-label="Official links"><a target="_blank" href="https://share.google/0pxKnKcUZ4lq9XoAI">Official Website
-                <span>↗</span></a><a target="_blank" href="https://www.instagram.com/globalresearchfoundation">Instagram
-                <span>↗</span></a><a target="_blank" href="https://www.facebook.com/share/1BQJE5KZXR/">Facebook <span>↗</span></a>
-                <a target="_blank" href="https://www.linkedin.com/company/global-research-and-foundation/">LinkedIn <span>↗</span></a>
-                <a target="_blank"
-                href="mailto:info@globalrfl.com">Email Us <span>↗</span></a><a  target="_blank" href="tel:+919187570091">Call +91 91875
-                70091 <span>↗</span></a><a target="_blank" href="tel:+919187570092">Call +91 91875 70092 <span>↗</span></a></nav>
+
+        <p>Opening our official contact details...</p>
+
+        <!-- Fallback if automatic redirection fails -->
+        <a href="connect.pdf">
+            View Contact Details
+        </a>
+
         <small>Connect • Collaborate • Grow</small>
+
     </main>
 </body>
 
